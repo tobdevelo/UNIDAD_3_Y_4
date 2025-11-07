@@ -1,0 +1,55 @@
+# === Compiled Java ===
+# Compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# === Build Tools ===
+# Carpetas de builds (Maven, Gradle, etc.)
+target/
+build/
+out/
+
+# === IDEs ===
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+nbproject/
+build.xml
+nb-configuration.xml
+
+# Visual Studio Code
+.vscode/
+
+# === System & Logs ===
+# Logs
+*.log
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# === Dependencias ===
+# Archivos de dependencias locales (si se usan)
+lib/
+
+# === Otros ===
+# Archivos generados por tests (reportes)
+/build/reports/
+/target/surefire-reports/
+/target/failsafe-reports/
+
+# Archivos de configuración local (ej. variables de entorno)
+.env
